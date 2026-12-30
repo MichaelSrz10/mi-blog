@@ -15,6 +15,7 @@ build/
 
 # -- Archivos de configuración del IDE --
 .idea/
+.vscode/
 *.swp
 
 # -- Archivos de logs --
