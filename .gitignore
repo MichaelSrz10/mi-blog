@@ -1,0 +1,21 @@
+# -- Dependencias --
+node_modules/
+vendor/
+
+# -- Archivos de compilación --
+build/
+*.min.js
+
+# -- Variables de entorno y secretos --
+.env
+*.key
+
+# -- Archivos del sistema --
+.DS_Store
+
+# -- Archivos de configuración del IDE --
+.idea/
+*.swp
+
+# -- Archivos de logs --
+*.log
